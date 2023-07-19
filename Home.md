@@ -56,5 +56,5 @@ This page will serve as a collection of resources for programming a robot.
 
 <h2> Radio Programming </h2>
 <p> 
-<a href="https://github.com/PIE-Cubed/2023Code/wiki/Programming-FRC-Radio-2023">Click here for FRC Radio 2023 programming</a>
+<a href="https://github.com/PIE-Cubed/Wiki/wiki/Programming-Radio">Click here for FRC Radio Programming</a>
 </p>
