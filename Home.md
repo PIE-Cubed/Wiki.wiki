@@ -49,7 +49,7 @@ This page will serve as a collection of resources for programming a robot.
 <a href="https://pdocs.kauailabs.com/navx-mxp/software/roborio-libraries/java/">NavX lib instructions</a>, or use <a href="https://www.kauailabs.com/dist/frc/2022/navx_frc.json">this link</a> in VS Code under "Manage Vendor Libraries"
 </p>
 
-<h2> Jettson Nano </h2>
+<h2> Jetson Nano </h2>
 <p>
 <a href="https://github.com/PIE-Cubed/2023-Jetson-Code/wiki">Click here for Jetson Nano wiki</a>
 </p>
