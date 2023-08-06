@@ -6,3 +6,5 @@
     &nbsp;
 </p>
 <img src="https://5ac841.p3cdn1.secureserver.net/wp-content/uploads/2015/12/cropped-ThunderLion-940-1098-3.bmp"></img>
+
+<h2> <a href="https://github.com/PIE-Cubed/Wiki/wiki/Setting-Up-Jetson-Nano"> Setting Up Jetson Nano </a> <br> </h2>
