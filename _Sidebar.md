@@ -1,5 +1,6 @@
 - <a href="https://github.com/PIE-Cubed/Wiki/wiki"> Home </a>
   - <a href="https://github.com/PIE-Cubed/Wiki/wiki#-informational-resources-"> Informational Resources </a>
   - <a href="https://github.com/PIE-Cubed/Wiki/wiki#-main-downloads-"> Main Downloads </a>
+  - <a href="https://github.com/PIE-Cubed/Wiki/wiki#-git-"> Git </a>
 - <a href="https://github.com/PIE-Cubed/Wiki/wiki/April-Tags-Home"> April Tags Home </a>
 - <a href="https://github.com/PIE-Cubed/Wiki/wiki/Programming-Radio"> Radio Programming </a>
