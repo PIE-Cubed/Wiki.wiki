@@ -14,7 +14,7 @@ This page will serve as a collection of resources for programming a robot.
 
 <h2> Main Downloads </h2>
 <p>
-<a href="https://docs.wpilib.org/en/stable/docs/zero-to-robot/step-2/wpilib-setup.html">Wpilib software</a>
+<a href="https://docs.wpilib.org/en/stable/docs/zero-to-robot/step-2/wpilib-setup.html">Wpilib software</a> - use the top-left of the 4 install options when they come up
 </p>
 <p>
 <a href="https://www.ni.com/en-us/support/downloads/drivers/download.frc-game-tools.html#473762">National Instruments Game Tools</a> - use 2199robolions@gmail.com
