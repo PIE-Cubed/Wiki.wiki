@@ -1,5 +1,5 @@
 - <a href="https://github.com/PIE-Cubed/Wiki/wiki"> Home </a>
-  - <a href="https://github.com/PIE-Cubed/Wiki/wiki#-informational-resources-"> Informational Resources </a>
+  - <a href="https://github.com/PIE-Cubed/Wiki/wiki#-informational-resources-"> Informational Resources (external) </a>
     - <a href="https://docs.wpilib.org/en/2022/index.html"> WPILib Home </a>
     - <a href="https://docs.wpilib.org/en/stable/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.html"> Wiring Diagram </a>
     - <a href="https://github.wpilib.org/allwpilib/docs/release/java/index.html"> Java API </a>
