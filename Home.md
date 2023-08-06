@@ -6,6 +6,9 @@ This page will serve as a collection of resources for programming a robot.
 <p>
 <a href="https://docs.wpilib.org/en/stable/index.html">Wpilib docs</a> contains general information for most of our programming.
 </p>
+<p>
+<a href="https://docs.google.com/presentation/d/1X0h0IZ9jCL88LLkT6qV2lcXYftOXGyi-lfK-U_IMPEY/edit?usp=drivesdk">Java PowerPoint</a> contains the specific Java features that we use. Meant to be covered by an instructor.
+</p>
 
 </br>
 
