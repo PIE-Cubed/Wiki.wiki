@@ -4,4 +4,5 @@
   - <a href="https://github.com/PIE-Cubed/Wiki/wiki#-git-"> Git </a>
   - <a href="https://github.com/PIE-Cubed/Wiki/wiki#-vendor-libraries-"> Vendor Libraries </a>
 - <a href="https://github.com/PIE-Cubed/Wiki/wiki/April-Tags-Home"> April Tags Home </a>
+  - <a href="https://github.com/PIE-Cubed/Wiki/wiki/Setting-Up-Jetson-Nano"> Setting up Jetson Nano </a>
 - <a href="https://github.com/PIE-Cubed/Wiki/wiki/Programming-Radio"> Radio Programming </a>
